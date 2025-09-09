@@ -1,4 +1,4 @@
-The operations of DBCache essentially are:
+The operations of DBCache are:
 ## GetData
 A client makes the request with an ID corresponding to a given object in cache.
 If it's in the cache, the server returns it to the client.
